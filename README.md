@@ -4,6 +4,16 @@ An interactive machine learning-powered web application built with Streamlit and
 
 ---
 
+## 📸 Application Screenshots
+
+### 🖼️ Application Dashboard Overview
+![Apex Finance Dashboard Overview](assets/dashboard_overview.png)
+
+### 🎯 Risk Assessment & Credit Score Results
+![Apex Finance Assessment Results](assets/assessment_results.png)
+
+---
+
 ## 🌟 Key Features
 
 - **🎯 Machine Learning Risk Engine**: Predicts loan default probabilities and assigns credit scores ranging from **300 (Poor)** to **900 (Excellent)**.
@@ -22,6 +32,9 @@ An interactive machine learning-powered web application built with Streamlit and
 │   ├── prediction_helper.py     # Prediction pipeline & risk scoring logic
 │   └── artifacts/
 │       └── model_data.joblib    # Trained model & scaler artifact
+├── assets/
+│   ├── dashboard_overview.png   # Dashboard UI screenshot
+│   └── assessment_results.png   # Risk results UI screenshot
 ├── artifacts/
 │   └── model_data.joblib        # Model artifact
 ├── dataset/                     # Training datasets (Bureau, Customers, Loans)
@@ -36,8 +49,8 @@ An interactive machine learning-powered web application built with Streamlit and
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-repository-url>
-cd Project2_Deployment_Resources
+git clone https://github.com/fazal-shaikh/Apex-Finance-Credit-Risk-Modelling.git
+cd Apex-Finance-Credit-Risk-Modelling
 ```
 
 ### 2. Install Dependencies
